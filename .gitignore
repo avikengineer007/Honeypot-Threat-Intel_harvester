@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Database & runtime data (never commit live honeypot data)
+data/*.db
+data/*.db-wal
+data/*.db-shm
+data/*.log
+
+# Exported feed files (generated on demand)
+*.stix.json
+feed.json
+feed.csv
+threat_feed.*
+
+# Test cache
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets — never commit API keys
+.env
+.env.local
+*.env
+
+# Paramiko host key cache
+known_hosts
